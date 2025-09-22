@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abdurrahman's Cool Website</title>
+    <style>
+        /* Cool gradient background */
+        body {
+            margin: 0;
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #6a11cb, #2575fc);
+            color: white;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        header {
+            text-align: center;
+            padding: 50px 20px;
+            background: rgba(0,0,0,0.2);
+            box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+        }
+
+        header h1 {
+            font-size: 3em;
+            margin: 0;
+            animation: glow 2s infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 10px #fff, 0 0 20px #fff; }
+            to { text-shadow: 0 0 20px #ff0, 0 0 30px #ff0; }
+        }
+
+        main {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+        }
+
+        main p {
+            font-size: 1.2em;
+            margin: 10px 0;
+        }
+
+        a.button {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 25px;
+            background: #ff6a00;
+            color: white;
+            border-radius: 25px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        a.button:hover {
+            background: #ff9e3c;
+            transform: scale(1.1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px 0;
+            background: rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Welcome to Abdurrahman's Cool Site!</h1>
+    </header>
+
+    <main>
+        <p>This is my personal space on the internet 🌐</p>
+        <p>Check out my <a class="button" href="#">Projects</a> and <a class="button" href="#">Contact Me</a></p>
+    </main>
+
+    <footer>
+        &copy; 2025 Abdurrahman. All rights reserved.
+    </footer>
+
+</body>
+</html>
